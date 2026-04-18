@@ -1,0 +1,24 @@
+.utility{
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-text{
+    color: rgb(189, 189, 189);
+}
+.nav-text:hover{
+    color: white;
+}
+
+.crsl{
+    margin-top: -200px;
+    z-index: 1;
+}
+
+.cntr{
+    background-color: white;
+    margin-top: -10px;
+    z-index: 4;
+}
+
