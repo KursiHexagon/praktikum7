@@ -1,1 +1,128 @@
 <!-- 2572027 - Silalahi, Lorenzo Julio Pardamean-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - 2572027</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body class="bg-body-tertiary d-flex flex-column vh-100 overflow-hidden">
+
+    <nav class="navbar navbar-expand-lg background-set">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar"
+                aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand fw-semibold fs-4 px-2" href="#">PT. Lorenzo</a>
+        </div>
+    </nav>
+
+    <div class="d-flex flex-grow-1 overflow-hidden">
+
+        <div class="offcanvas-lg offcanvas-start bg-secondary sidebar-width" id="sidebar" tabindex="-1">
+            <div class="offcanvas-header">
+                <button type="button" class="btn-close btn-close-white ms-auto"
+                    data-bs-dismiss="offcanvas" data-bs-target="#sidebar"
+                    aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body px-4 py-2">
+                <ul class="list-unstyled d-flex flex-column gap-3 px-2">
+                    <li><a href="#" class="text-decoration-none text-light">Dashboard</a></li>
+                    <li><a href="#" class="text-decoration-none text-light">Profile</a></li>
+                    <li><a href="#" class="text-decoration-none text-light">Product</a></li>
+                    <li><a href="#" class="text-decoration-none text-light">Gallery</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <main class="content-wrapper flex-grow-1 overflow-y-auto d-flex justify-content-center py-5">
+            <div class="container">
+                <div class="card shadow-sm">
+
+                    <div class="row g-0 align-items-stretch">
+                        <div class="d-flex flex-column col-12 col-md-4 bg-body-tertiary p-5 border-end justify-content-center">
+                            <div class="bg-dark text-light fw-bold p-3 mb-4 align-self-center d-flex align-items-center justify-content-center rounded logo shadow-sm fs-4">LOGO
+                            </div>
+                            <h4 class="fw-bolder text-center">PT. "Nama Anda"</h4>
+                            <p class="text-body-secondary fs-6 text-center px-4">Jl. Surya Sumantri No.X Bandung,
+                                Indonesia</p>
+                        </div>
+
+                        <div class="col-12 col-md-8 lh-lg">
+                            <div class="card-body px-4 py-5">
+                                <h5 class="card-title fw-bold">Penjelasan Perusahaan</h5>
+                                <p class="card-text text-secondary fw-normal">
+                                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, quas adipisci saepe
+                                    inventore ad tenetur fugiat architecto eos esse tempora facilis, consectetur illum
+                                    earum hic sapiente voluptatem, ipsum labore! Incidunt? Ipsam mollitia minima modi iste
+                                    voluptates optio, voluptatibus, fugiat dicta impedit quaerat eligendi praesentium
+                                    reiciendis necessitatibus commodi sit nobis molestias.<br /><br />
+                                    Rerum, porro molestias recusandae pariatur, facere dolorem, veritatis cupiditate
+                                    odio in sed tenetur ex. Aliquam repellat vitae labore alias accusamus unde voluptate
+                                    quas natus, enim temporibus omnis quasi, atque error.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row g-0 ">
+                        <div class="col-12">
+                            <h3 class="text-center fw-bold my-5 px-4">Pertanyaan Seputar Perusahaan</h3>
+                            <div class="accordion" id="accordionTravel">
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseOne" aria-expanded="true"
+                                            aria-controls="collapseOne">
+                                            Bagaimana?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse show"
+                                        data-bs-parent="#accordionTravel">
+                                        <div class="accordion-body">
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, quas adipisci
+                                            saepe inventore ad tenetur fugiat architecto eos esse tempora facilis,
+                                            consectetur illum earum hic sapiente voluptatem, ipsum labore!
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                            aria-expanded="false" aria-controls="collapseTwo">
+                                            Apakah?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionTravel">
+                                        <div class="accordion-body">
+                                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum, porro
+                                            molestias recusandae pariatur, facere dolorem, veritatis cupiditate odio.
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+</body>
+
+</html>

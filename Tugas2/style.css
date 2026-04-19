@@ -1,0 +1,13 @@
+.background-set{
+    background-color: #CED4DA;
+}
+
+.logo{
+    width: 120px;
+    height: 120px;
+}
+
+.sidebar-width {
+    width: 200px;
+    flex-shrink: 0;
+}
