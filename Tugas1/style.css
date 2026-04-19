@@ -17,8 +17,15 @@
 }
 
 .cntr{
-    background-color: white;
-    margin-top: -10px;
+    background-color: #F8F9FB;
+    width: 100%;
+    max-width: 100%;
+    margin-top: -220px;
+    position: relative;
     z-index: 4;
+    padding: 3rem 6rem;
 }
 
+footer{
+    margin-top: -50px;
+}
